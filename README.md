@@ -25,7 +25,7 @@ Blender Manager is an open-source tool for keep your Blender updated, organized 
 
 ![5](https://github.com/user-attachments/assets/7325f458-e405-41d5-a225-7df15ff6b1f1)
 
-![6](https://github.com/user-attachments/assets/e388930a-c6df-4d6e-977b-c1509e2e734f)
+![6](images/project-info.png)
 
 ![7](https://github.com/user-attachments/assets/8eb8e308-550b-490f-8195-4fc44250c4f0)
 
